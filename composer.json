@@ -3,6 +3,7 @@
     "description": "A feature-oriented framework built on Laravel.",
     "type": "library",
     "require": {
+        "yowjerry/chillbook": "^1.0",
         "php": "^8.3",
         "laravel/framework": "^13.0"
     },
