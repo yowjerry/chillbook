@@ -9,14 +9,11 @@ class Chillbook{
 
     }
     public function boot(){
-        $this->include_helper_functions();
         $this->features_directories = glob(normalize_os_path(app_path('Chillbook/Features/*/')))?:[];
         $this->register_views_namespaces();
         $this->create_routes();
     }
-    public function include_helper_functions(){
-        require_once __DIR__.'/Features/Shared/functions.php';
-    }
+
     public function register_views_namespaces(){
         $view_namespace_types = ['Pages','Components'];
         foreach($this->features_directories as $feature_directory){
